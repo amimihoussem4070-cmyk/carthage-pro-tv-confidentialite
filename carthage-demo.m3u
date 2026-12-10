@@ -1,0 +1,9 @@
+#EXTM3U
+# Big Buck Bunny © 2008 Blender Foundation / www.bigbuckbunny.org
+# CC BY 3.0 https://creativecommons.org/licenses/by/3.0/
+# Film https://commons.wikimedia.org/wiki/File:Big_Buck_Bunny_alt.webm
+# Extrait https://commons.wikimedia.org/wiki/File:Big_Buck_Bunny_-_closing_credits.webm
+#EXTINF:-1 group-title="Films de test",Big Buck Bunny - Blender Foundation
+https://upload.wikimedia.org/wikipedia/commons/8/88/Big_Buck_Bunny_alt.webm
+#EXTINF:-1 group-title="Séries de test",Big Buck Bunny - Générique S01E01 - démo
+https://upload.wikimedia.org/wikipedia/commons/e/ec/Big_Buck_Bunny_-_closing_credits.webm
